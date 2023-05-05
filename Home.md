@@ -1,4 +1,4 @@
-👋 Welcome to my wiki!
+# 👋 Welcome to my wiki!
 
 This is my wiki for project "Blok Tech". In this wiki you'll find the process of my project from the ideation phase untill the deployment of the application.
 
