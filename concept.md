@@ -1,6 +1,6 @@
 # Concept
 
-<img src="img/brainstorm.jpg" width="300px" alt="Concept ideas sketch">
+<img src="img/brainstorm.jpg" width="100%" alt="Concept ideas sketch">
 
 Write about your ideas and concepts you have come up with for the matching application.
 
