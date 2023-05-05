@@ -1,8 +1,6 @@
 # Concept
 
-<img width="1163" alt="Concept ideas" src="https://user-images.githubusercontent.com/94455025/171420033-31d870b0-b894-4f1c-95bb-b21bf0a0764e.png"><br>
-
-![Alt text](https://assets.digitalocean.com/articles/alligator/boo.svg)
+<img src="img/brainstorm.jpg" width="300px" alt="Concept ideas sketch">
 
 Write about your ideas and concepts you have come up with for the matching application.
 
