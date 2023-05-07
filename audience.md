@@ -1,13 +1,14 @@
 # Target Audience
 
-Think about your target audience. It always helps to have one core audience you will be designing for. For example; sport fanatics to match people based on sports, netflixers to match people based on what series they want to watch etc. 
+Students studying in Amsterdam have a passion for adventure and exploring new places, but have a limited budget. These students are interested in joining pre-organized trips that match their interests. They are typically between the ages of 18 and 28, and are seeking unique and authentic experiences that allow them to connect with other like-minded travelers.
 
-- What do you know about these people
-- What are their wishes and challenges? 
-- Can you find more information about them online? 
-- Can you talk to a few members of your target audience to ask them what they think is important?
+The students have the following characteristics:
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/stepping-stones/empathy-map
-* https://cmdmethods.nl/cards/field/interview
-* https://cmdmethods.nl/cards/field/focus-group
+- Students studying in Amsterdam
+- Passion for adventure and exploring new places
+- Open-minded and willing to try new things
+- Interested in joining pre-organized trips created by others
+- Typically between the ages of 18 and 28
+- Likely to be active on social media and interested in sharing their travel experiences with others
+
+<img src="images/audience.jpg" width="100%" alt="Target Audience Moodboard">
