@@ -2,7 +2,7 @@
 
 ## Brainstorming
 
-In this phase of the project, I conducted some brainstorming sessions to generate creative ideas for the application that I wanted to build. I drew a mind map and identified areas that interested me. Ultimately, I decided to develop a travel application because I enjoy traveling and exploring the world.
+In this phase of the project, I have done some brainstorming sessions to generate creative ideas for the application that I wanted to build. I drew a mind map and identified areas that interested me. Ultimately, I decided to develop a travel application because I enjoy traveling and exploring the world.
 
 <img src="https://raw.githubusercontent.com/wiki/bahaasala/blok-tech/img/brainstorm.jpg" width="100%" alt="Concept ideas sketch">
 
@@ -19,15 +19,16 @@ There will be two types of users:
 - Trip organizers: these are users who create and organize trips for others to join.
 - Trip participants: These are users who join pre-organized trips created by the organizers.
 
-Write about your ideas and concepts you have come up with for the matching application.
+## Other applications with similar ideas:
 
-- Did you look at other matching applications for ideas?
-- What features do other matching applications have?
+- Airbnb Experiences: Airbnb offers experiences all over the world. You can choose the place, date, and number of guests, and then you'll get a list of different activities available in the chosen place.
 
-Methods that can be used for research:
+- G Adventures: Reconnect to your world with small group travel. In this community, you can find a variety of destinations to visit with small groups. Each destination offers different tours with clear information about the itinerary.
 
-- https://cmdmethods.nl/cards/library/benchmark-creation
-- https://cmdmethods.nl/cards/library/best-good-and-bad-practices
-- https://cmdmethods.nl/cards/library/competitive-analysis
-- https://cmdmethods.nl/cards/stepping-stones/concept
-- https://cmdmethods.nl/cards/workshop/ideation
+## Features that other travel applications have:
+
+- Intrepid offers the option to search for trips by entering the destination and date in the search field, and you'll get a list of trips that match your search.
+
+- With Intrepid, you can select the desired travel date and check the availability of the trip for that date.
+
+- To book your chosen tour with Intrepid, you can fill out a form and submit it to them.
