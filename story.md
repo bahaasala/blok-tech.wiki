@@ -1,4 +1,4 @@
-# Job Story
+# Job Stories
 
 1- As a user of JourneyLink, I want to browse pre-organized trips created by organizers so that I can find a trip that fits my interests and budget.
 
@@ -10,8 +10,15 @@
 
 5- As a user of JourneyLink, I want to have access to a community of other travelers with whom I can share travel tips and advice.
 
-Write ~5 (or more) Job Stories (to generate ideas) and pick one to continue working on. Also explain what features you looked at from other matching applications. Clearly explain why you decided to pick one Job Story to continue working on as a feature.
+## Chosen Job Story
 
-Methods that can be used for research:
+My choice would go to this Job Story:
+
+- As a user of JourneyLink, I want to be able to book a pre-organized trip and check availability so that I can plan my travel with ease.
+
+**Why this Job Story?**
+This Job Story is a key feature of the application. It allows users to book trips after reviewing the provided information and selecting their preferred availability. As a developer, this feature presents many options to build it, including reading and storing data. It also provides opportunities to learn how to work with this data on both the client-side and server-side.
+
+Reference used:
 
 - https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
