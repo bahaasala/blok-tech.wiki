@@ -12,7 +12,7 @@
 
 ## Chosen Job Story
 
-My choice would go to this Job Story:
+My choice would be this Job Story:
 
 - As a user of JourneyLink, I want to be able to book a pre-organized trip and check availability so that I can plan my travel with ease.
 
