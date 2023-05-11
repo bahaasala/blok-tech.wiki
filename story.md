@@ -17,6 +17,7 @@ My choice would be this Job Story:
 - As a user of JourneyLink, I want to be able to book a pre-organized trip and check availability so that I can plan my travel with ease.
 
 **Why this Job Story?**
+
 This Job Story is a key feature of the application. It allows users to book trips after reviewing the provided information and selecting their preferred availability. As a developer, this feature presents many options to build it, including reading and storing data. It also provides opportunities to learn how to work with this data on both the client-side and server-side.
 
 Reference used:
