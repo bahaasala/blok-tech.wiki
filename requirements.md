@@ -18,8 +18,11 @@ These are the requirements for the application, which have been developed based 
 | Sharing pictures in the community channel of the app                                           |   W    |
 
 **M** = Must Have
+
 **S** = Should Have
+
 **C** = Could Have
+
 **W** = Won't Have
 
 Methods that can be used for research:
