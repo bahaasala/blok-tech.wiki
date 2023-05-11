@@ -1,4 +1,6 @@
-# Requirements List
+# Requirement List
+
+These are the requirements for the application, which have been developed based on the Job Stories. The must-have features are based on the chosen Job Story and the specific feature that I want to build, and will be my primary focus during the project. To categorize the requirement list, I used the MoSCoW method.
 
 | Requirements                                                                                   | MoSCoW |
 | ---------------------------------------------------------------------------------------------- | :----: |
@@ -10,13 +12,15 @@
 | Leave reviews and ratings for trips and organizers.                                            |   S    |
 | Allow users to see the availability of alternative trips if the selected trip is fully booked. |   S    |
 | Connect with local guides and tour operators.                                                  |   C    |
+| Editing profile, interests and places where you have been                                      |   C    |
+| Adding friends and invite them to join a trip                                                  |   C    |
+| Chat with other travelers                                                                      |   W    |
+| Sharing pictures in the community channel of the app                                           |   W    |
 
-M = Must Have
-S = Should Have
-C = Could Have
-W = Won't Have
-
-Split up your Job Stories in clear technical requirements and create a full requirement list. Try to think mostly in technical requirements. It might be a good idea to 'split' up your requirements list and categorize your requirements based on the MoSCow method.
+**M** = Must Have
+**S** = Should Have
+**C** = Could Have
+**W** = Won't Have
 
 Methods that can be used for research:
 
