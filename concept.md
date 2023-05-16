@@ -4,7 +4,7 @@
 
 In this phase of the project, I have done some brainstorming sessions to generate creative ideas for the application that I wanted to build. I drew a mind map and identified areas that interested me. Ultimately, I decided to develop a travel application because I enjoy traveling and exploring the world.
 
-<img src="https://raw.githubusercontent.com/wiki/bahaasala/blok-tech/img/brainstorm.jpg" width="100%" alt="Concept ideas sketch">
+<img src="./img/brainstorm.jpg" width="100%" alt="Concept ideas sketch">
 
 ## My interest
 

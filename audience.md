@@ -11,4 +11,4 @@ The students have the following characteristics:
 - Typically between the ages of 18 and 28
 - Likely to be active on social media and interested in sharing their travel experiences with others
 
-<img src="https://raw.githubusercontent.com/wiki/bahaasala/blok-tech/img/audience.jpg" width="100%" alt="Target Audience Moodboard">
+<img src="./img/audience.jpg" width="100%" alt="Target Audience Moodboard">
