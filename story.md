@@ -1,20 +1,20 @@
 # Job Stories
 
-1- As a user of JourneyLink, I want to browse pre-organized trips created by organizers so that I can find a trip that fits my interests and budget.
+1- As a user of Explora, I want to browse pre-organized trips created by organizers so that I can find a trip that fits my interests and budget.
 
-2- As a user of JourneyLink, I want to be able to book a pre-organized trip and check availability so that I can plan my travel with ease.
+2- As a user of Explora, I want to be able to book a pre-organized trip and check availability so that I can plan my travel with ease.
 
-3- As a user of JourneyLink, I want to create a profile that showcases the places I have been to and the destinations I want to visit so that I can connect with other like-minded travelers.
+3- As a user of Explora, I want to create a profile that showcases the places I have been to and the destinations I want to visit so that I can connect with other like-minded travelers.
 
-4- As a user of JourneyLink, I want to receive recommendations for pre-organized trips based on my profile and interests so that I can discover new and exciting destinations.
+4- As a user of Explora, I want to receive recommendations for pre-organized trips based on my profile and interests so that I can discover new and exciting destinations.
 
-5- As a user of JourneyLink, I want to have access to a community of other travelers with whom I can share travel tips and advice.
+5- As a user of Explora, I want to have access to a community of other travelers with whom I can share travel tips and advice.
 
 ## Chosen Job Story
 
 My choice would be this Job Story:
 
-- As a user of JourneyLink, I want to be able to book a pre-organized trip and check availability so that I can plan my travel with ease.
+- As a user of Explora, I want to be able to book a pre-organized trip and check availability so that I can plan my travel with ease.
 
 **Why this Job Story?**
 
