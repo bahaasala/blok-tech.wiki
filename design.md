@@ -8,7 +8,9 @@ To design a new user-friendly interface and aligns with the concept, I collected
 
 ## Style Guide
 
-This is my style guide for the application. You'll find the typography, colors, elements style and the logo.
+This is my style guide for the application. You'll find here the typography, colors, elements style and the logo.
+
+<img src="./img/style_guide.jpg" width="100%" alt="Target Audience Moodboard">
 
 **Why did i choose these?**
 
@@ -25,7 +27,6 @@ This is my style guide for the application. You'll find the typography, colors, 
 > > Check out my figma workspace:
 > > https://www.figma.com/file/3fJ1LXa9Gv3b6PaKsfCgWV/Project-Tech?type=design&node-id=0%3A1&t=98e7h8E3XEg3lmEA-1
 
-<img src="./img/style_guide.jpg" width="100%" alt="Target Audience Moodboard">
 Reference:
 
 - https://cmdmethods.nl/cards/stepping-stones/mood-board
