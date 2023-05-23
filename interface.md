@@ -16,13 +16,13 @@ After creating the style guide, I began creating simple wireframe sketches for t
 
 This wireflow demonstrates the step-by-step functionality of the feature within the application, covering the entire process from start to finish. It illustrates how the feature will work and the user's journey throughout.
 
-<img src="./img/wireflow.jpg" width="100%" alt="Wireflow">
+<img src="./img/wireflow1.jpg" width="100%" alt="Wireflow">
 
 ## HiFi Wirefames
 
 I transformed my basic wireframes into high-quality screens. Following my style guide, I designed these screens to reflect the overall look and feel of the application. I filled them with content and focused on maintaining consistency throughout the design.
 
-<img src="./img/wireflow.jpg" width="100%" alt="Wireflow">
+<img src="./img/wireflow1.jpg" width="100%" alt="Wireflow">
 
 Reference:
 
