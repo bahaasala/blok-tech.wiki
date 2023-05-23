@@ -2,7 +2,7 @@
 
 ## Week 1
 
-> 🗓 17-04-2023 till 23-04-2023
+> 🗓 17-04-2023 till 21-04-2023
 
 I started the project by coming up with a concept and deciding who my target audience would be. Then, I created a mind map and searched for other websites that have similar ideas. I also looked for travel apps with interesting features to get some inspiration.
 
@@ -20,22 +20,24 @@ Concept:
 
 - [Requirements](https://github.com/bahaasala/blok-tech/wiki/requirements)
 
+- [Interface](https://github.com/bahaasala/blok-tech/wiki/interface)
+
 ## Week 2
 
-> 🗓 24-04-2023 till 30-04-2023
+> 🗓 24-04-2023 till 28-04-2023
 
 ## Week 3
 
-> 🗓 24-04-2023 till 30-04-2023
+> 🗓 01-05-2023 till 05-05-2023
 
 ## Week 4
 
-> 🗓 24-04-2023 till 30-04-2023
+> 🗓 08-05-2023 till 12-05-2023
 
 ## Week 5
 
-> 🗓 24-04-2023 till 30-04-2023
+> 🗓 15-05-2023 till 19-05-2023
 
 ## Week 6
 
-> 🗓 24-04-2023 till 30-04-2023
+> 🗓 22-05-2023 till 26-05-2023
