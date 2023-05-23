@@ -4,13 +4,13 @@
 
 To design a new user-friendly interface and aligns with the concept, I collected pictures and designs of travel apps created by other designers. I searched for inspiration on platforms like Dribbble and Behance, and I also asked my friend to share some ideas using a tool called Midjourney. Finally, I organized all these visual references into a moodboard.
 
-<img src="./img/inspiration.jpg" width="100%" alt="Target Audience Moodboard">
+<img src="./img/inspiration.jpg" width="100%" alt="Inspiration Moodboard">
 
 ## Style Guide
 
 This is my style guide for the application. You'll find here the typography, colors, elements style and the logo.
 
-<img src="./img/style_guide.jpg" width="100%" alt="Target Audience Moodboard">
+<img src="./img/style_guide.jpg" width="100%" alt="Explora Style Guide">
 
 **Why did i choose these?**
 
@@ -31,3 +31,5 @@ Reference:
 
 - https://cmdmethods.nl/cards/stepping-stones/mood-board
 - https://dribbble.com
+- https://www.behance.net
+- http://midjourney.com
