@@ -18,11 +18,16 @@ This wireflow demonstrates the step-by-step functionality of the feature within 
 
 <img src="./img/wireflow1.jpg" width="100%" alt="Wireflow">
 
-## HiFi Wirefames
+## HiFi Screens
 
 I transformed my basic wireframes into high-quality screens. Following my style guide, I designed these screens to reflect the overall look and feel of the application. I filled them with content and focused on maintaining consistency throughout the design.
 
-<img src="./img/wireflow1.jpg" width="100%" alt="Wireflow">
+<img src="./img/design.jpg" width="100%" alt="Wireflow">
+
+> Are you interested in my design process?
+>
+> > Check out my figma workspace:
+> > https://www.figma.com/file/3fJ1LXa9Gv3b6PaKsfCgWV/Project-Tech?type=design&node-id=0%3A1&t=98e7h8E3XEg3lmEA-1
 
 Reference:
 
