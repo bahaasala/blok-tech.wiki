@@ -12,6 +12,7 @@
 - [Version Control](https://github.com/bahaasala/blok-tech/wiki/git)
 - [Local Dev Environment](https://github.com/bahaasala/blok-tech/wiki/local)
 - [Linters and Standards](https://github.com/bahaasala/blok-tech/wiki/linters)
+- [Sass](https://github.com/bahaasala/blok-tech/wiki/sass)
 - [Deployment](https://github.com/bahaasala/blok-tech/wiki/deployment)
 
 ## Server-side
