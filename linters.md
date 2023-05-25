@@ -25,7 +25,7 @@ A linter is a tool to help you improve your code. But in what ways does it do th
 
 ## Chosen Linter
 
-<img src="./img/eslint-logo.jpg" width="100%" alt="Linter">
+<img src="./img/eslint-logo.jpg" width="50%" alt="Linter">
 
 ESLint analyzes your code for issues. It's integrated into popular text editors and can be included in your continuous integration process.
 
@@ -63,7 +63,8 @@ Code formatters are tools that automatically organize and structure source code.
 
 ## Chosen Formatter
 
-<img src="./img/prettier.jpg" width="100%" alt="Prettier">
+<img src="./img/prettier.jpg" width="50%" alt="Prettier">
+
 I chose to use Prettier because of its extensive features and compatibility with various programming languages such as JavaScript, HTML, CSS, SCSS, and markdown files.
 
 I installed this as an extention in my Visual Studio Code.

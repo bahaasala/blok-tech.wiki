@@ -13,7 +13,6 @@
 - [Local Dev Environment](https://github.com/bahaasala/blok-tech/wiki/local)
 - [Linters and Formatters](https://github.com/bahaasala/blok-tech/wiki/linters)
 - [Sass](https://github.com/bahaasala/blok-tech/wiki/sass)
-- [Deployment](https://github.com/bahaasala/blok-tech/wiki/deployment)
 
 ## 🕹 Server-side
 
