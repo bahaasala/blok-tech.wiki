@@ -1,6 +1,6 @@
 ## Concept
 
-- [Ideas & Concept](https://github.com/bahaasala/blok-tech/wiki/concept) 💡
+- 💡[Ideas & Concept](https://github.com/bahaasala/blok-tech/wiki/concept)
 - [Target Audience](https://github.com/bahaasala/blok-tech/wiki/audience)
 - [Job Stories](https://github.com/bahaasala/blok-tech/wiki/story)
 - [Requirements](https://github.com/bahaasala/blok-tech/wiki/requirements)
