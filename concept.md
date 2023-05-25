@@ -32,3 +32,9 @@ There will be two types of users:
 - With Intrepid, you can select the desired travel date and check the availability of the trip for that date.
 
 - To book your chosen tour with Intrepid, you can fill out a form and submit it to them.
+
+Reference:
+
+- https://www.gadventures.com
+- http://intrepidtravel.com
+- http://airbnb.nl
