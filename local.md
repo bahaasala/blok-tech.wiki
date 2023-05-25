@@ -26,7 +26,7 @@ I customized my Visual Studio Code to enhance my coding experience and improve m
 
 ## Custom dotfiles
 
-I use .env.example to give the user a template with how the original file would looks like. I also added
+I use the .env.example file to provide users with a template that shows how the original file should look.
 
 <img src="./img/env-example.jpg" width="50%" alt="Env example">
 
