@@ -1,6 +1,6 @@
 # Feedback
 
-**Feedback recieved:**
+**Feedback received:**
 
 Date: 22-05-2023
 
