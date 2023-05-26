@@ -27,9 +27,9 @@ This is my style guide for the application. You'll find here the typography, col
 > > Check out my figma workspace:
 > > https://www.figma.com/file/3fJ1LXa9Gv3b6PaKsfCgWV/Project-Tech?type=design&node-id=0%3A1&t=98e7h8E3XEg3lmEA-1
 
-Reference:
-
-- https://cmdmethods.nl/cards/stepping-stones/mood-board
-- https://dribbble.com
-- https://www.behance.net
-- http://midjourney.com
+> Reference:
+>
+> - https://cmdmethods.nl/cards/stepping-stones/mood-board
+> - https://dribbble.com
+> - https://www.behance.net
+> - http://midjourney.com

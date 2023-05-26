@@ -30,8 +30,8 @@ I use the .env.example file to provide users with a template that shows how the 
 
 <img src="./img/env-example.jpg" width="50%" alt="Env example">
 
-References:
-
-- https://code.visualstudio.com/docs/getstarted/themes
-- https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-ar21.png
-- https://code.visualstudio.com/docs/editor/extension-marketplace
+> References:
+>
+> - https://code.visualstudio.com/docs/getstarted/themes
+> - https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-ar21.png
+> - https://code.visualstudio.com/docs/editor/extension-marketplace

@@ -35,7 +35,7 @@ Whenever I make changes to the index.scss file, the CSS files will be automatica
 
 I followed a step-by-step article for this setup. You can find the link to the article below.
 
-Referencess:
-
-- https://sass-lang.com
-- https://medium.com/@jeffreyneuberger/add-sass-scss-to-a-node-js-project-9cdc623b9cea
+> Referencess:
+>
+> - https://sass-lang.com
+> - https://medium.com/@jeffreyneuberger/add-sass-scss-to-a-node-js-project-9cdc623b9cea

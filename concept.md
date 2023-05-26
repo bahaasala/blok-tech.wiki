@@ -33,8 +33,8 @@ There will be two types of users:
 
 - To book your chosen tour with Intrepid, you can fill out a form and submit it to them.
 
-References:
-
-- https://www.gadventures.com
-- http://intrepidtravel.com
-- http://airbnb.nl
+> References:
+>
+> - https://www.gadventures.com
+> - http://intrepidtravel.com
+> - http://airbnb.nl

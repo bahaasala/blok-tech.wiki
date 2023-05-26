@@ -25,8 +25,8 @@ These are the requirements for the application, which have been developed based 
 
 **W** = Won't Have
 
-Methods that can be used for research:
+> Methods that can be used for research:
 
-- https://cmdmethods.nl/cards/stepping-stones/requirements-list
-- https://en.wikipedia.org/wiki/MoSCoW_method
-- https://www.productplan.com/glossary/moscow-prioritization/
+> - https://cmdmethods.nl/cards/stepping-stones/requirements-list
+> - https://en.wikipedia.org/wiki/MoSCoW_method
+> - https://www.productplan.com/glossary/moscow-prioritization/
