@@ -80,8 +80,3 @@ trip.availability.forEach((available) => {
 This is how my folder structure looks like. A well-organized folder structure is essential for a professional and organized application. It makes file management easier, improves collaboration, and reduces issues.
 
 <img src="./img/app-structure.jpg" width="50%" alt="App structure">
-
-> Referencess:
->
-> - https://sass-lang.com
-> - https://medium.com/@jeffreyneuberger/add-sass-scss-to-a-node-js-project-9cdc623b9cea
