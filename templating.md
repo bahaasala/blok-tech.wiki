@@ -26,7 +26,7 @@ I chose EJS as the templating engine because it's easy to understand and use. It
 
 To have a consistent layout throughout my application, I added the "express-ejs-layouts" plugin. This lets me use a single layout for all my web pages. I followed the article below to set up and configure this in my project.
 
-> Reference:
+> References:
 >
 > - https://ejs.co
 > - https://ejs.co

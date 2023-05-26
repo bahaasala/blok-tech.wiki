@@ -15,6 +15,6 @@ Explain in your own words what a progressive enhancement is. Then document the r
 
 <img src="./img/nos.jpg" width="100%" alt="Example NOS">
 
-Reference used:
+References used:
 
 - https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement

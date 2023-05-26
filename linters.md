@@ -76,7 +76,7 @@ Write about how you implemented linters and how you researched them.
 - How are your linters and formatters being used? Through NPM run script? With an extension in your code editor?
 - How did you configure the linters and what rules are you using?
 
-Reference:
+References:
 
 - https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/
 - https://raw.githubusercontent.com/DXHeroes/knowledge-base-content/master/files/linting.png

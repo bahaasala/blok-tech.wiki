@@ -29,7 +29,7 @@ I transformed my basic wireframes into high-quality screens. Following my style 
 > > Check out my figma workspace:
 > > https://www.figma.com/file/3fJ1LXa9Gv3b6PaKsfCgWV/Project-Tech?type=design&node-id=0%3A1&t=98e7h8E3XEg3lmEA-1
 
-Reference:
+References:
 
 - https://cmdmethods.nl/cards/workshop/sketching
 - https://cmdmethods.nl/cards/stepping-stones/design-specification

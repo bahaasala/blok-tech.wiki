@@ -12,3 +12,7 @@ The students have the following characteristics:
 - Likely to be active on social media and interested in sharing their travel experiences with others
 
 <img src="./img/audience.jpg" width="100%" alt="Target Audience Moodboard">
+
+> References
+>
+> - https://unsplash.com

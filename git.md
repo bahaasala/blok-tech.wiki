@@ -28,7 +28,7 @@ I use the command line when cloning projects, pushing changes quickly, and troub
 
 I use SSH for my GitHub workflow. In the beginning, I faced some trouble because I had two GitHub accounts. However, I managed to fix the issue by updating my SSH key for my main account. Now, I have all my projects under one account. To accomplish this, I followed the instructions provided in the GitHub docs, which can be found in the references section below.
 
-Reference:
+References:
 
 - https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
 - https://code.visualstudio.com/docs/sourcecontrol/overview#:~:text=The%20Source%20Control%20icon%20in,STAGED%20CHANGES%20and%20MERGE%20CHANGES.
