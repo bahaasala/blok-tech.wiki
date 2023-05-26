@@ -25,7 +25,7 @@ A linter is a tool to help you improve your code. But in what ways does it do th
 
 ## Chosen Linter
 
-<img src="./img/eslint-logo.jpg" width="50%" alt="Linter">
+<img src="./img/eslint-logo.jpg" width="50%" alt="ESLint">
 
 ESLint analyzes your code for issues. It's integrated into popular text editors and can be included in your continuous integration process.
 
@@ -49,7 +49,7 @@ npm install --save-dev eslint
 
 I have customized this configuration specifically for my project. I chose to use it to effectively customize ESLint for my code.
 
-<img src="./img/eslint.jpg" width="50%" alt="Linter">
+<img src="./img/eslint.jpg" width="50%" alt="ESLint">
 
 ## What is a Formatter?
 

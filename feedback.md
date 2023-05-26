@@ -1,3 +1,13 @@
 # Feedback
 
-This page can be used to document feedback your received from teachers or students.
+**Feedback recieved:**
+
+Date: 22-05-2023
+
+From: Julia Hoek
+
+<img src="./img/feedback1.jpg" width="100%" alt="Feedback page 1">
+
+<img src="./img/feedback2.jpg" width="100%" alt="Feedback page 2">
+
+<img src="./img/feedback2.jpg" width="100%" alt="Feedback page 2">
