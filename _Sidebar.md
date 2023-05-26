@@ -30,4 +30,3 @@
 
 - [Feedback](https://github.com/bahaasala/blok-tech/wiki/feedback)
 - [Process](https://github.com/bahaasala/blok-tech/wiki/process)
-- [Resources](https://github.com/bahaasala/blok-tech/wiki/resources)
