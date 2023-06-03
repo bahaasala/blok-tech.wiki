@@ -22,7 +22,7 @@ On my homepage, there will be a slider displaying images of all the trips. It wi
 
 - All users should receive the same information, including all the pictures.
 - This functionality must work on all web browsers.
-- The slider should work without the need for CSS and JavaScript. These will only be used as extras to enhance the visual appeal and provide users with a better experience.
+- The component should work without the need for CSS and JavaScript. These will only be used as extras to enhance the visual appeal and provide users with a better experience.
 
 I have created a sketch to illustrate how I plan to achieve this:
 
