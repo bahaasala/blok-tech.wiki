@@ -16,7 +16,7 @@ The Intersection Observer API is great for your web application because it helps
 
 ### How does it work?
 
-<video src="./video/intersection-observer.mov" width="50%"></video>
+https://github.com/bahaasala/blok-tech/assets/103375195/8d73652c-f27d-4ea9-a62f-278342636554
 
 ## Window (onload) - Web API
 
