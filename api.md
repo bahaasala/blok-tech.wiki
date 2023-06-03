@@ -88,12 +88,96 @@ window.addEventListener("load", () => {
 
 ## Unsplash API - Third party
 
-Why this:
-exactly data that i need?
-how does it work?
+Unsplash offers a library of photos contributed by a global community of photographers, making it a go-to source for finding stunning visuals.
+
+<img src="./img/unsplash.jpg" width="100%" alt="Unsplash">
+
+## Unsplash API
+
+The Unsplash API is a handy tool that lets developers easily access a vast collection of high-quality, free-to-use images for their applications or websites. It allows developers to search for specific photos, retrieve images based on keywords, and even upload their own pictures to the Unsplash platform. It's a great resource for adding visually appealing content to projects without worrying about licensing restrictions.
+
+<img src="./img/unsplash-api.jpg" width="100%" alt="Unsplash API">
+
+## Why?
+
+In my travel web application, instead of manually searching and storing professional photos for various trips, I found it beneficial to utilize the Unsplash API. By integrating this API, I can easily access a wide range of high-quality images taken by photographers. This not only saves time but also enhances the user experience by showcasing stunning visuals throughout the app.
+
+## How does it work?
+
+I signed up for the Unsplash API and created a project. Then, I received an API key which I added to my environment file. In my JavaScript file, I used this key to make requests. In the server.js file, specifically in the homepage route, I wrote a function that searches for trips in the database and sends a request to Unsplash to get data.
+
+In my code, I chose to get regular image URLs instead of very high-quality ones to improve performance. I also extracted alt text from the image descriptions to make them accessible.
+
+This is how my unsplash.js file looks like:
+
+```js
+require("dotenv").config();
+
+const accessKey = process.env.ACCESS_KEY_UNSPLASH;
+
+const searchPhotos = async (query, orderBy) => {
+  try {
+    const response = await fetch(
+      `https://api.unsplash.com/search/photos?query=${query}&per_page=5`,
+      {
+        headers: {
+          Authorization: `Client-ID ${accessKey}`,
+        },
+      }
+    );
+
+    const data = await response.json();
+
+    const photos = data.results.map((photo) => ({
+      url: photo.urls.regular,
+      alt: photo.description,
+    }));
+
+    return photos;
+  } catch (error) {
+    console.error("Error:", error);
+    return [];
+  }
+};
+
+module.exports = {
+  searchPhotos: searchPhotos,
+};
+```
+
+And this is the code where i make the requests with in server.js:
+
+```js
+const updatedTrips = await Promise.all(
+  trips.map(async (trip) => {
+    const photos = await unsplash.searchPhotos(trip.destination);
+    trip.images = photos.map((photo) => {
+      return {
+        url: photo.url,
+        alt: photo.alt,
+      };
+    });
+    await db.collection("trips").updateOne({ _id: trip._id }, { $set: trip });
+    return trip;
+  })
+);
+```
+
+### Fallback
+
+I'm getting 5 url's per request and i store these in the database for fallback if the requests are finished.
+
+```js
+await db.collection("trips").updateOne({ _id: trip._id }, { $set: trip });
+```
+
+> Url's in database
+> <img src="./img/fallback.jpg" width="100%" alt="fallback">
 
 > References:
 >
 > - https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API
 > - https://developer.mozilla.org/en-US/docs/Web/API/Window/load_event
 > - https://caniuse.com/?search=intersection%20observer
+> - https://caniuse.com/?search=window%20api%20load%20event
+> - https://unsplash.com/developers
