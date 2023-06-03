@@ -62,10 +62,12 @@ I have tested my component in both Safari and Chrome, and it works perfectly in 
 
 ## The end result:
 
-> Only Html
-> <img src="./img/only-html.jpg" width="100%" alt="Slideshow Component only html">
+**Only Html**
 
-> HTML and CSS
-> <img src="./img/html-css.jpg" width="100%" alt="Slideshow Component html and css">
+<img src="./img/only-html.jpg" width="40%" alt="Slideshow Component only html">
 
-> HTML, CSS and JS
+**HTML and CSS**
+
+<img src="./img/html-css.jpg" width="50%" alt="Slideshow Component html and css">
+
+**HTML, CSS and JS**
