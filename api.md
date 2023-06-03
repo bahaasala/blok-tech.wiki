@@ -16,7 +16,38 @@ The Intersection Observer API is great for your web application because it helps
 
 ### How does it work?
 
+The elements and the book button are displayed when they are within the visible area of the viewport.
+
 https://github.com/bahaasala/blok-tech/assets/103375195/8d73652c-f27d-4ea9-a62f-278342636554
+
+This is how my code looks like. I made use of arrow functions and ES6:
+
+```js
+// Intersection observer
+const options = {
+  rootMargin: "0px 0px -50px 0px",
+  threshold: 0,
+};
+
+const slideInLeftElements = document.querySelectorAll(".slide-in-left");
+const slideInTopElements = document.querySelectorAll(".slide-in-top");
+const delay = 500;
+
+const callback = (entries, observer) => {
+  entries.forEach((entry, index) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => {
+        entry.target.classList.add("in-view");
+      }, index * delay);
+      observer.unobserve(entry.target);
+    }
+  });
+};
+
+const observer = new IntersectionObserver(callback, options);
+slideInLeftElements.forEach((element) => observer.observe(element));
+slideInTopElements.forEach((element) => observer.observe(element));
+```
 
 ## Window (onload) - Web API
 
