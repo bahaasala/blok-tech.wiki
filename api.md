@@ -67,6 +67,11 @@ Using the window onload event allows you to display a loading screen until the e
 
 When the window onload event occurs, a loading screen with an animation will be displayed. The loading screen will remain visible for an additional 2 seconds after the page has finished loading to showcase the animation.
 
+
+https://github.com/bahaasala/blok-tech/assets/103375195/c91a843a-1c34-4deb-821e-216c2549ac10
+
+
+
 ## Unsplash API - Third party
 
 Why this:
