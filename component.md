@@ -71,3 +71,6 @@ I have tested my component in both Safari and Chrome, and it works perfectly in 
 <img src="./img/html-css.jpg" width="50%" alt="Slideshow Component html and css">
 
 **HTML, CSS and JS**
+
+https://github.com/bahaasala/blok-tech/assets/103375195/77b7d382-f7da-47f2-99e8-40096f7ac027
+
