@@ -16,7 +16,7 @@ The Intersection Observer API is great for your web application because it helps
 
 ### How does it work?
 
-<video src="./video/intersection-observer.mp4" width="50%" autoplay></video>
+<video src="./video/intersection-observer.mov" width="50%"></video>
 
 ## Window (onload) - Web API
 
