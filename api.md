@@ -4,7 +4,7 @@
 
 ## Intersection Observer - Web API
 
-The Intersection Observer API is a tool that helps web developers track when an element on a webpage becomes visible or hidden as you scroll or interact with the page. It's useful for things like lazy-loading images, creating infinite scrolling websites, and measuring ad visibility. It makes it easier to decide when to show or hide elements or trigger animations based on what the user can see on the screen.
+The Intersection Observer API is a tool that helps web developers track when an element on a webpage becomes visible or hidden as you scroll or interact with the page. It's useful for things like lazy-loading images and creating infinite scrolling websites. It makes it easier to decide when to show or hide elements or trigger animations based on what the user can see on the screen.
 
 At the time of writing, this API is available in all major browsers, as you can see in the table below:
 
