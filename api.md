@@ -67,10 +67,24 @@ Using the window onload event allows you to display a loading screen until the e
 
 When the window onload event occurs, a loading screen with an animation will be displayed. The loading screen will remain visible for an additional 2 seconds after the page has finished loading to showcase the animation.
 
-
 https://github.com/bahaasala/blok-tech/assets/103375195/c91a843a-1c34-4deb-821e-216c2549ac10
 
+<img src="./img/window-onload-sketch.jpg" width="75%" alt="Window load sketch">
 
+This is how my code looks like. I made use of arrow functions and ES6:
+
+```js
+// Loading animation - Window: load event
+window.addEventListener("load", () => {
+  const loadingElement = document.querySelector(".loading");
+  const main = document.querySelector("main");
+
+  setTimeout(() => {
+    loadingElement.style.display = "none";
+    main.style.display = "block";
+  }, 500);
+});
+```
 
 ## Unsplash API - Third party
 
