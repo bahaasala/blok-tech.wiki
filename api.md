@@ -8,7 +8,7 @@ The Intersection Observer API is a tool that helps web developers track when an 
 
 At the time of writing, this API is available in all major browsers, as you can see in the table below:
 
-<img src="./img/intersection-observer.jpg" width="100%" alt="Progressive Enhancement Explora">
+<img src="./img/intersection-observer.jpg" width="100%" alt="Intersection Observer">
 
 ### Why?
 
@@ -51,9 +51,21 @@ slideInTopElements.forEach((element) => observer.observe(element));
 
 ## Window (onload) - Web API
 
-research:
-choice:
-how does it work?
+The Window web API represents the browser window that contains a web page. It provides access to the document loaded in that window and serves as a global object for JavaScript code running in the window.
+
+The window onload event is triggered when the entire webpage, including all its components like stylesheets, scripts, images, and iframes, has finished loading. It indicates that the page is fully rendered and ready for interaction. In simpler terms, the window load event tells us when everything on the webpage has loaded and is ready to be used.
+
+At the time of writing, this API is available in all major browsers, as you can see in the table below:
+
+<img src="./img/window-load.jpg" width="100%" alt="Window load">
+
+### Why?
+
+Using the window onload event allows you to display a loading screen until the entire webpage is fully loaded. This ensures a smoother user experience by showing the page only when it's ready for interaction.
+
+### How does it work?
+
+When the window onload event occurs, a loading screen with an animation will be displayed. The loading screen will remain visible for an additional 2 seconds after the page has finished loading to showcase the animation.
 
 ## Unsplash API - Third party
 
